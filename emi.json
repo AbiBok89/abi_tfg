@@ -1,6 +1,16 @@
 {
   "favorites": [],
   "lookup_history": [
+    {
+      "type": "item",
+      "id": "minecraft:stick",
+      "amount": 9
+    },
+    {
+      "type": "item",
+      "id": "tfc:stick_bunch",
+      "amount": 2
+    },
     "item:tfg:food/thyme_vegetable_soup",
     "item:tfg:food/thyme_honey_carrots",
     "item:tfg:food/rosemary_marinated_lamb",
