@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "2026-12-18-0-13-21-2",
+      "date": "2026-12-18",
+      "title": "Обновление TerraFirmaGreg-Modern",
+      "body": "",
+      "packVersion": "0.13.21.2"
+    },
+    {
       "id": "2026-12-18-0-13-21",
       "date": "2026-12-18",
       "title": "Обновление TerraFirmaGreg-Modern 0.13.21",
