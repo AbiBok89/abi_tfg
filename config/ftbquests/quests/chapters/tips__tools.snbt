@@ -10,14 +10,20 @@
 		{
 			id: "1AD1F9822B738105"
 			linked_quest: "2E36E5755B2F551C"
-			x: 1.5d
+			x: 1.0d
 			y: 8.5d
 		}
 		{
 			id: "338395C5F9B3A67D"
 			linked_quest: "044DD42F4F1E900F"
 			x: 2.5d
-			y: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "045419B644817907"
+			linked_quest: "4DFBC01957E99F9B"
+			x: 17.5d
+			y: 1.0d
 		}
 	]
 	quests: [
@@ -50,7 +56,7 @@
 			subtitle: "{quests.tfg_tips.first_backpack.subtitle}"
 			tasks: [{
 				id: "5E0385522B78E03A"
-				item: "sophisticatedbackpacks:backpack"
+				item: "gregpacks:primitive_omnipack"
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.first_backpack.title}"
@@ -61,17 +67,20 @@
 			dependencies: [
 				"125563A12EE5C296"
 				"56CA2EB7812529C5"
+				"2C35D4E01AEC02AA"
+				"5F3063C539C9CBBF"
 			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.red_steel_backpack.desc}"]
 			id: "4B79026C8D2DACC4"
 			subtitle: "{quests.tfg_tips.red_steel_backpack.subtitle}"
 			tasks: [{
 				id: "651E492E49A866DE"
-				item: "sophisticatedbackpacks:iron_backpack"
+				item: "gregpacks:basic_omnipack"
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.red_steel_backpack.title}"
-			x: 18.0d
+			x: 17.5d
 			y: 2.0d
 		}
 		{
@@ -82,47 +91,90 @@
 			description: ["{quests.tfg_tips.backpack_upgrades.desc}"]
 			id: "1B0C58B15E7F62B3"
 			subtitle: "{quests.tfg_tips.backpack_upgrades.subtitle}"
-			tasks: [{
-				id: "00DE24C80F1E9A1B"
-				item: "sophisticatedbackpacks:upgrade_base"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "00DE24C80F1E9A1B"
+					item: "gregpacks:lv_module_base"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3E0BDC6E7C51D42C"
+					item: "gregpacks:mv_module_base"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "3A3B3EF72F6E8997"
+					item: "gregpacks:hv_module_base"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "520C1EE0E26BEA4E"
+					item: "gregpacks:ev_module_base"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "01BE9257D6A34865"
+					item: "gregpacks:iv_module_base"
+					optional_task: true
+					type: "item"
+				}
+				{
+					disable_toast: true
+					id: "1F81B0B502129A09"
+					item: "gregpacks:luv_module_base"
+					optional_task: true
+					type: "item"
+				}
+			]
 			title: "{quests.tfg_tips.backpack_upgrades.title}"
-			x: 16.5d
+			x: 16.0d
 			y: 4.0d
 		}
 		{
 			dependencies: [
 				"4B79026C8D2DACC4"
-				"7567E885B7166603"
+				"3F5E2493002E0DAC"
+				"16A6AE5C770DB83A"
 			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.aluminium_backpack.desc}"]
+			icon: "gregpacks:advanced_omnipack"
 			id: "0FFBB6177DEB0A23"
 			subtitle: "{quests.tfg_tips.aluminium_backpack.subtitle}"
-			tasks: [{
-				id: "21EFA480785F7049"
-				item: "sophisticatedbackpacks:gold_backpack"
-				type: "item"
-			}]
-			title: "{quests.tfg_tips.aluminium_backpack.title}"
-			x: 19.0d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"0FFBB6177DEB0A23"
-				"7FA0ACB7F161F378"
+			tasks: [
+				{
+					id: "21EFA480785F7049"
+					item: "gregpacks:advanced_omnipack"
+					type: "item"
+				}
+				{
+					id: "6AC1BFA4EFA63390"
+					item: "gregpacks:energy_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "007DFD3BC7C62DF3"
+					item: "gregpacks:charging_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "65FCFB4E1B982AFF"
+					item: "gregpacks:magnet_module_2"
+					optional_task: true
+					type: "item"
+				}
 			]
-			description: ["{quests.tfg_tips.titanium_backpack.desc}"]
-			id: "5D188F6C46EA9ED0"
-			subtitle: "{quests.tfg_tips.titanium_backpack.subtitle}"
-			tasks: [{
-				id: "70358381977F885B"
-				item: "sophisticatedbackpacks:diamond_backpack"
-				type: "item"
-			}]
-			title: "{quests.tfg_tips.titanium_backpack.title}"
-			x: 20.0d
+			title: "{quests.tfg_tips.aluminium_backpack.title}"
+			x: 19.5d
 			y: 2.0d
 		}
 		{
@@ -136,153 +188,137 @@
 			subtitle: "{quests.tfg_tips.crafting_upgrade.subtitle}"
 			tasks: [{
 				id: "24835F05BC647EE1"
-				item: "sophisticatedbackpacks:crafting_upgrade"
+				item: "gregpacks:crafting_module"
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.crafting_upgrade.title}"
-			x: 18.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["1B0C58B15E7F62B3"]
-			description: ["{quests.tfg_tips.advanced_upgrades.desc}"]
-			id: "38FC4B876B96B77F"
-			subtitle: "{quests.tfg_tips.advanced_upgrades.subtitle}"
-			tasks: [
-				{
-					id: "22EB35740D104EBB"
-					item: "sophisticatedbackpacks:filter_upgrade"
-					type: "item"
-				}
-				{
-					id: "3699A2517B75FBD3"
-					item: "sophisticatedbackpacks:advanced_filter_upgrade"
-					type: "item"
-				}
-			]
-			title: "{quests.tfg_tips.advanced_upgrades.title}"
-			x: 18.0d
+			x: 17.5d
 			y: 3.5d
 		}
 		{
 			dependencies: [
 				"384B4517EB4F2687"
-				"38FC4B876B96B77F"
+				"4433748B4DA986B0"
 			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.all_backpack_upgrades.desc}"]
 			id: "07700ADA82788D61"
 			optional: true
 			shape: "heart"
-			subtitle: "{quests.tfg_tips.all_backpack_upgrades.subtitle}"
 			tasks: [
 				{
 					id: "17ACA935E068F505"
-					item: "sophisticatedbackpacks:pickup_upgrade"
+					item: "gregpacks:charging_module_1"
 					type: "item"
 				}
 				{
 					id: "71BFE15269AF003F"
-					item: "sophisticatedbackpacks:advanced_pickup_upgrade"
+					item: "gregpacks:charging_module_2"
 					type: "item"
 				}
 				{
 					id: "1F464403CAFB846C"
-					item: "sophisticatedbackpacks:magnet_upgrade"
+					item: "gregpacks:charging_module_3"
 					type: "item"
 				}
 				{
 					id: "2D96819E1EACD3D5"
-					item: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					item: "gregpacks:crafting_module"
 					type: "item"
 				}
 				{
 					id: "7B869BD328658A8F"
-					item: "sophisticatedbackpacks:void_upgrade"
+					item: "gregpacks:energy_module_1"
 					type: "item"
 				}
 				{
 					id: "23C08741706EFAB9"
-					item: "sophisticatedbackpacks:advanced_void_upgrade"
+					item: "gregpacks:energy_module_2"
 					type: "item"
 				}
 				{
 					id: "28694EC9474F6F89"
-					item: "sophisticatedbackpacks:restock_upgrade"
+					item: "gregpacks:energy_module_3"
 					type: "item"
 				}
 				{
 					id: "456D6D4DD7DBF2F1"
-					item: "sophisticatedbackpacks:advanced_restock_upgrade"
+					item: "gregpacks:feeding_module"
 					type: "item"
 				}
 				{
 					id: "23FF54BBD392FEDD"
-					item: "sophisticatedbackpacks:deposit_upgrade"
+					item: "gregpacks:fluid_module_1"
 					type: "item"
 				}
 				{
 					id: "5B5F33BB1555878B"
-					item: "sophisticatedbackpacks:tool_swapper_upgrade"
+					item: "gregpacks:fluid_module_2"
 					type: "item"
 				}
 				{
 					id: "35065D8DB0BAD94E"
-					item: "sophisticatedbackpacks:advanced_tool_swapper_upgrade"
+					item: "gregpacks:fluid_module_3"
 					type: "item"
 				}
 				{
 					id: "1D56B738DC0B4645"
-					item: "sophisticatedbackpacks:jukebox_upgrade"
+					item: "gregpacks:item_module_1"
 					type: "item"
 				}
 				{
 					id: "6D1D4EDEB22738A9"
-					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					item: "gregpacks:item_module_2"
 					type: "item"
 				}
 				{
 					id: "10842F2A12CA8439"
-					item: "sophisticatedbackpacks:everlasting_upgrade"
+					item: "gregpacks:item_module_3"
 					type: "item"
 				}
 				{
 					id: "1B0CA61FB32AB731"
-					item: "sophisticatedbackpacks:advanced_refill_upgrade"
+					item: "gregpacks:magnet_module_1"
 					type: "item"
 				}
 				{
 					id: "54DB147D6D5CA300"
-					item: "sophisticatedbackpacks:refill_upgrade"
+					item: "gregpacks:magnet_module_2"
 					type: "item"
 				}
 				{
 					id: "59E128E411C2F1B2"
-					item: "sophisticatedbackpacks:advanced_deposit_upgrade"
+					item: "gregpacks:maintenance_module"
 					type: "item"
 				}
 				{
 					id: "72281E0F0CCE2EB9"
-					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					item: "gregpacks:oversize_module"
 					type: "item"
 				}
 				{
 					id: "4791539E1F6BA061"
-					item: "sophisticatedbackpacks:stonecutter_upgrade"
+					item: "gregpacks:stonecutter_module"
 					type: "item"
 				}
 				{
 					id: "48BDD2BB39BFCED2"
-					item: "sophisticatedbackpacks:feeding_upgrade"
+					item: "gregpacks:toolbelt_module"
 					type: "item"
 				}
 				{
 					id: "61776E81CC7B8F0B"
-					item: "sophisticatedbackpacks:advanced_feeding_upgrade"
+					item: "gregpacks:void_module_1"
+					type: "item"
+				}
+				{
+					id: "61776E81CC7B8F0C"
+					item: "gregpacks:void_module_2"
 					type: "item"
 				}
 			]
 			title: "{quests.tfg_tips.all_backpack_upgrades.title}"
-			x: 19.5d
+			x: 19.0d
 			y: 4.0d
 		}
 		{
@@ -321,46 +357,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["4433748B4DA986B0"]
-			description: ["{quests.tfg_tips.maxed_out_toolbelt.desc}"]
-			id: "3439B50B06C5BC5D"
-			shape: "heart"
-			subtitle: "{quests.tfg_tips.maxed_out_toolbelt.subtitle}"
-			tasks: [{
-				icon: {
-					Count: 1
-					id: "toolbelt:belt"
-					tag: {
-						Items: [{
-							Count: 1b
-							Slot: 0
-							id: "minecraft:wooden_pickaxe"
-							tag: {
-								Damage: 0
-							}
-						}]
-						Size: 9.0d
-					}
-				}
-				id: "1E84FC347B772440"
-				item: {
-					Count: 1
-					id: "ftbfiltersystem:smart_filter"
-					tag: {
-						"ftbfiltersystem:filter": "nbt(fuzzy:{Size:9.0d})"
-					}
-				}
-				match_nbt: true
-				title: "{quests.tfg_tips.maxed_out_toolbelt.task}"
-				type: "item"
-			}]
-			title: "{quests.tfg_tips.maxed_out_toolbelt.title}"
-			x: 12.5d
-			y: 4.5d
-		}
-		{
 			dependencies: [
-				"7FA5B6354A49C396"
+				"1B0C58B15E7F62B3"
 				"76F88CCE8FEF27B4"
 			]
 			dependency_requirement: "one_completed"
@@ -368,20 +366,13 @@
 			guide_page: "tfg:field_guide tfg:logistics/personal_storage 12"
 			id: "4433748B4DA986B0"
 			subtitle: "{quests.tfg_tips.toolbelt.subtitle}"
-			tasks: [
-				{
-					id: "72ED34F55F7DDC14"
-					item: "toolbelt:belt"
-					type: "item"
-				}
-				{
-					id: "3AD198BF4ECFCB8B"
-					item: "toolbelt:pouch"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3CBFCE4056003BF0"
+				item: "gregpacks:toolbelt_module"
+				type: "item"
+			}]
 			title: "{quests.tfg_tips.toolbelt.title}"
-			x: 10.5d
+			x: 17.5d
 			y: 4.5d
 		}
 		{
@@ -454,6 +445,11 @@
 				{
 					id: "441FD9DFB12362DB"
 					item: "sns:bound_leather_strip"
+					type: "item"
+				}
+				{
+					id: "4765FE1F2A0AC45C"
+					item: "sns:reinforced_fabric"
 					type: "item"
 				}
 			]
@@ -536,21 +532,38 @@
 		}
 		{
 			dependencies: [
-				"5D188F6C46EA9ED0"
-				"0FB5E513356117C1"
+				"0FFBB6177DEB0A23"
+				"53833D685AD45872"
+				"7AC97F7850E31D95"
 			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.tungstensteel_backpack.desc}"]
+			icon: "gregpacks:elite_omnipack"
 			id: "13F2929C1C303A0B"
 			shape: "gear"
-			size: 4.0d
+			size: 3.0d
 			subtitle: "{quests.tfg_tips.tungstensteel_backpack.subtitle}"
-			tasks: [{
-				id: "452555CFE4B8EEBE"
-				item: "sophisticatedbackpacks:netherite_backpack"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "452555CFE4B8EEBE"
+					item: "gregpacks:elite_omnipack"
+					type: "item"
+				}
+				{
+					id: "60941A5640832469"
+					item: "gregpacks:energy_module_3"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0C0AE5199B5358A8"
+					item: "gregpacks:charging_module_3"
+					optional_task: true
+					type: "item"
+				}
+			]
 			title: "{quests.tfg_tips.tungstensteel_backpack.title}"
-			x: 22.964285714285722d
+			x: 22.464285714285722d
 			y: 2.0357142857142847d
 		}
 		{
@@ -576,7 +589,7 @@
 				item: "gtceu:item_smart_filter"
 				type: "item"
 			}]
-			x: 10.0d
+			x: 9.5d
 			y: 8.0d
 		}
 		{
@@ -614,7 +627,7 @@
 				}
 			]
 			title: "{quests.high_voltage.250_iq.title}"
-			x: 10.0d
+			x: 9.5d
 			y: 9.0d
 		}
 		{
@@ -643,7 +656,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.crates.title}"
-			x: 7.0d
+			x: 6.5d
 			y: 6.0d
 		}
 		{
@@ -661,7 +674,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tape.title}"
-			x: 7.0d
+			x: 6.5d
 			y: 7.0d
 		}
 		{
@@ -674,26 +687,8 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.gt_filters.title}"
-			x: 9.0d
+			x: 8.5d
 			y: 8.5d
-		}
-		{
-			dependencies: [
-				"2D2CB8104E40E808"
-				"278F18477F9B7E08"
-			]
-			dependency_requirement: "one_completed"
-			description: ["{quests.tfg_tips.nano_saber.desc}"]
-			id: "7A4C6930EF68646E"
-			subtitle: "{quests.tfg_tips.nano_saber.subtitle}"
-			tasks: [{
-				id: "41A7611367BBD2A7"
-				item: "gtceu:nano_saber"
-				type: "item"
-			}]
-			title: "{quests.tfg_tips.nano_saber.title}"
-			x: 11.5d
-			y: 11.0d
 		}
 		{
 			dependencies: ["2D2CB8104E40E808"]
@@ -712,8 +707,8 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.magnets.title}"
-			x: 11.5d
-			y: 12.0d
+			x: 9.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["57FE828BAA8F6276"]
@@ -731,104 +726,8 @@
 				}
 				type: "item"
 			}]
-			x: 8.5d
-			y: 14.0d
-		}
-		{
-			dependencies: [
-				"7516BF9C12015DF3"
-				"1FF607647FA682B3"
-				"16B735F9C391D260"
-			]
-			dependency_requirement: "one_completed"
-			description: ["{quests.tfg_tips.nano_armor.desc}"]
-			id: "38FF003C9349C0F2"
-			subtitle: "{quests.tfg_tips.nano_armor.subtitle}"
-			tasks: [
-				{
-					id: "7C3E295B35639EC9"
-					item: {
-						Count: 1
-						id: "gtceu:nanomuscle_helmet"
-						tag: { }
-					}
-					type: "item"
-				}
-				{
-					id: "5A6F7D3FBD64E383"
-					item: "gtceu:nanomuscle_chestplate"
-					type: "item"
-				}
-				{
-					id: "71FC38DE4929E578"
-					item: "gtceu:nanomuscle_leggings"
-					type: "item"
-				}
-				{
-					id: "275CF158B69FF055"
-					item: "gtceu:nanomuscle_boots"
-					type: "item"
-				}
-			]
-			title: "{quests.tfg_tips.nano_armor.title}"
-			x: 5.0d
-			y: 14.0d
-		}
-		{
-			dependencies: [
-				"7516BF9C12015DF3"
-				"11DE49B8724C2603"
-			]
-			dependency_requirement: "one_completed"
-			description: ["{quests.tfg_tips.quarktech.desc}"]
-			id: "4D5B75F5270CCBD3"
-			subtitle: "{quests.tfg_tips.quarktech.subtitle}"
-			tasks: [
-				{
-					id: "4DFF8E5F32E7AFC3"
-					item: {
-						Count: 1
-						id: "gtceu:quarktech_helmet"
-						tag: { }
-					}
-					type: "item"
-				}
-				{
-					id: "3AA49E7CEA246A9B"
-					item: "gtceu:quarktech_chestplate"
-					type: "item"
-				}
-				{
-					id: "573F87C0CFC826DA"
-					item: "gtceu:quarktech_leggings"
-					type: "item"
-				}
-				{
-					id: "0452DFF0948B9B3E"
-					item: "gtceu:quarktech_boots"
-					type: "item"
-				}
-			]
-			title: "{quests.tfg_tips.quarktech.title}"
-			x: 6.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["4D5B75F5270CCBD3"]
-			description: ["{quests.tfg_tips.adv_quarktech.desc}"]
-			id: "035B0FDD90E51C0C"
-			subtitle: "{quests.tfg_tips.adv_quarktech.subtitle}"
-			tasks: [{
-				id: "154A01EC8F888EDB"
-				item: {
-					Count: 1
-					id: "gtceu:advanced_quarktech_chestplate"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 6.0d
-			y: 15.0d
+			x: 4.5d
+			y: 13.0d
 		}
 		{
 			dependencies: [
@@ -875,22 +774,8 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.gt_power_tools.title}"
-			x: 10.5d
+			x: 8.5d
 			y: 11.5d
-		}
-		{
-			dependencies: ["02FDECC931B5E8EF"]
-			description: ["{quests.tfg_tips.armor.desc}"]
-			icon: "gtceu:advanced_integrated_circuit"
-			id: "7516BF9C12015DF3"
-			tasks: [{
-				id: "666B73CFDEA434F9"
-				title: "Armor"
-				type: "checkmark"
-			}]
-			title: "{quests.tfg_tips.armor.title}"
-			x: 5.5d
-			y: 13.0d
 		}
 		{
 			dependencies: ["02FDECC931B5E8EF"]
@@ -905,8 +790,8 @@
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.hazard_materials.title}"
-			x: 9.5d
-			y: 14.0d
+			x: 5.5d
+			y: 13.0d
 		}
 		{
 			dependencies: ["57FE828BAA8F6276"]
@@ -924,8 +809,8 @@
 				}
 				type: "item"
 			}]
-			x: 10.5d
-			y: 14.0d
+			x: 6.5d
+			y: 13.0d
 		}
 		{
 			dependencies: [
@@ -985,8 +870,8 @@
 				}
 			]
 			title: "{quests.tfg_tips.hazmat.title}"
-			x: 9.5d
-			y: 15.0d
+			x: 5.5d
+			y: 14.0d
 		}
 		{
 			dependencies: ["02FDECC931B5E8EF"]
@@ -1010,7 +895,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.long_distance_fluids.title}"
-			x: 6.0d
+			x: 5.5d
 			y: 6.0d
 		}
 		{
@@ -1035,7 +920,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.long_distance_items.title}"
-			x: 5.0d
+			x: 4.5d
 			y: 6.0d
 		}
 		{
@@ -1055,7 +940,7 @@
 				type: "dimension"
 			}]
 			title: "{quests.tfg_tips.gt.title}"
-			x: 4.5d
+			x: 4.0d
 			y: 8.5d
 		}
 		{
@@ -1068,7 +953,7 @@
 				item: "gtceu:duct_tape"
 				type: "item"
 			}]
-			x: 3.5d
+			x: 3.0d
 			y: 11.0d
 		}
 		{
@@ -1089,7 +974,7 @@
 				type: "item"
 			}]
 			title: "Tricorder"
-			x: 2.5d
+			x: 2.0d
 			y: 11.0d
 		}
 		{
@@ -1102,7 +987,7 @@
 				item: "gtceu:machine_memory_card"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 10.5d
 		}
 		{
@@ -1116,25 +1001,8 @@
 				item: "gtceu:terminal"
 				type: "item"
 			}]
-			x: 1.5d
+			x: 1.0d
 			y: 9.5d
-		}
-		{
-			dependencies: ["38FF003C9349C0F2"]
-			description: ["{quests.tfg_tips.adv_nano_armor.desc}"]
-			id: "4C37DAD7C66523CC"
-			subtitle: "{quests.tfg_tips.adv_nano_armor.subtitle}"
-			tasks: [{
-				id: "05BCE3FC68B3C66E"
-				item: {
-					Count: 1
-					id: "gtceu:advanced_nanomuscle_chestplate"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 5.0d
-			y: 15.0d
 		}
 		{
 			dependencies: ["2D959136A5FC5F46"]
@@ -1176,7 +1044,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.lamps.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 12.0d
 		}
 		{
@@ -1212,7 +1080,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.glass_blocks.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 12.0d
 		}
 		{
@@ -1234,7 +1102,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.glassblowing_tools.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 12.0d
 		}
 		{
@@ -1295,7 +1163,7 @@
 				}
 			]
 			title: "{quests.tfg_tips.glassblowing.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 10.5d
 		}
 		{
@@ -1316,7 +1184,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.trowel.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 9.0d
 		}
 		{
@@ -1339,7 +1207,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.fishing_net.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 7.5d
 		}
 		{
@@ -1366,7 +1234,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.cane.title}"
-			x: -2.5d
+			x: -2.0d
 			y: 9.0d
 		}
 		{
@@ -2203,7 +2071,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.digger_helmet.title}"
-			x: -6.5d
+			x: -6.0d
 			y: 7.5d
 		}
 		{
@@ -2283,8 +2151,8 @@
 				}
 			]
 			title: "{quests.tfg_tips.chalk.title}"
-			x: -1.5d
-			y: 5.0d
+			x: 0.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2297,8 +2165,8 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tape_measure.title}"
-			x: -2.5d
-			y: 4.0d
+			x: -0.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["72B3EA6588E18CCC"]
@@ -2319,7 +2187,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tools_tips.markings.title}"
-			x: 0.0d
+			x: 0.5d
 			y: 5.0d
 		}
 		{
@@ -2341,7 +2209,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.tools_tips.harvest_basket.title}"
-			x: -6.0d
+			x: -5.5d
 			y: 10.0d
 		}
 		{
@@ -2544,8 +2412,8 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.toolbox.title}"
-			x: 9.0d
-			y: 5.0d
+			x: 10.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -2605,7 +2473,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.hiking.title}"
-			x: -3.0d
+			x: -2.5d
 			y: 10.0d
 		}
 		{
@@ -2623,7 +2491,11 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["72B3EA6588E18CCC"]
+			dependencies: [
+				"72B3EA6588E18CCC"
+				"18EC4CB75BF22292"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.tools_tips.mattocks.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/roads"
 			icon: {
@@ -2696,7 +2568,11 @@
 			y: -7.0d
 		}
 		{
-			dependencies: ["15277C12EEB517E1"]
+			dependencies: [
+				"15277C12EEB517E1"
+				"5903C9AE3493EEED"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.tools_tips.concrete_roads.desc}"]
 			disable_toast: true
 			guide_page: "tfg:field_guide tfg:logistics/roads 12"
@@ -2788,7 +2664,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.feeding_troughs.title}"
-			x: -6.0d
+			x: -5.5d
 			y: 6.5d
 		}
 		{
@@ -2812,7 +2688,7 @@
 				type: "item"
 			}]
 			title: "{quests.tfg_tips.scraping_knives.title}"
-			x: -3.0d
+			x: -2.5d
 			y: 6.5d
 		}
 		{
@@ -2839,10 +2715,12 @@
 				}
 			]
 			title: "{quests.tfg_tips.tools_tips.swim_gear.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 6.0d
 		}
 		{
+			dependencies: ["72B3EA6588E18CCC"]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.terrafirmacraft.desc}"]
 			disable_toast: true
 			icon: {
@@ -2867,11 +2745,15 @@
 				type: "dimension"
 			}]
 			title: "{quests.tfg_tips.terrafirmacraft.title}"
-			x: -4.5d
+			x: -4.0d
 			y: 8.25d
 		}
 		{
-			dependencies: ["15277C12EEB517E1"]
+			dependencies: [
+				"15277C12EEB517E1"
+				"258335BDE0B7E1E7"
+			]
+			dependency_requirement: "one_completed"
 			description: ["{quests.tfg_tips.tools_tips.asphalt_roads.desc}"]
 			guide_page: "tfg:field_guide tfg:logistics/roads 22"
 			icon: "tfg:asphalt_mix_bucket"
@@ -2892,6 +2774,203 @@
 			title: "{quests.tfg_tips.tools_tips.asphalt_roads.title}"
 			x: 1.5d
 			y: -8.5d
+		}
+		{
+			dependencies: ["72B3EA6588E18CCC"]
+			description: ["{quests.tfg_tips.flare_gun.desc}"]
+			icon: "mts:mtsofficialpack.gunflaregun"
+			id: "06F4C692ED412A5A"
+			subtitle: "{quests.tfg_tips.flare_gun.subtitle}"
+			tasks: [
+				{
+					id: "36E4096866FBF84F"
+					item: "mts:mtsofficialpack.gunflaregun"
+					type: "item"
+				}
+				{
+					id: "10670C6A5DD69F2B"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mts:mtsofficialpack.bulletflare_blue)item(mts:mtsofficialpack.bulletflare_green)item(mts:mtsofficialpack.bulletflare_rainbow)item(mts:mtsofficialpack.bulletflare_red)item(mts:mtsofficialpack.bulletflare_white)item(mts:mtsofficialpack.bulletflare_yellow))"
+						}
+					}
+					title: "{quests.tfg_tips.flare_gun.task}"
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.flare_gun.title}"
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["72B3EA6588E18CCC"]
+			description: ["{quests.tfg_tips.confetti_gun.desc}"]
+			id: "6D50AF0594FB6FD8"
+			subtitle: "{quests.tfg_tips.confetti_gun.subtitle}"
+			tasks: [{
+				id: "7770BE795A08D1AF"
+				item: "mts:mtsofficialpack.gunconfetti"
+				type: "item"
+			}]
+			title: "{quests.tfg_tips.confetti_gun.title}"
+			x: -2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["72B3EA6588E18CCC"]
+			description: ["{quests.tfg_tips.painting.desc}"]
+			icon: {
+				Count: 1
+				id: "xercapaint:item_palette"
+				tag: {
+					basic: [B;
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+						1b
+					]
+				}
+			}
+			id: "698B40B159E55C62"
+			subtitle: "{quests.tfg_tips.painting.subtitle}"
+			tasks: [
+				{
+					id: "1905BD260D8FF2B2"
+					item: "xercapaint:item_palette"
+					type: "item"
+				}
+				{
+					id: "58631CC46F2AC043"
+					item: "xercapaint:item_easel"
+					type: "item"
+				}
+				{
+					id: "0FA9DCB4FAB88F1F"
+					item: {
+						Count: 1
+						id: "ftbfiltersystem:smart_filter"
+						tag: {
+							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfg:paint_canvases)"
+						}
+					}
+					title: "{quests.tasktype.item.any} #tfg:paint_canvases"
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.painting.title}"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4B79026C8D2DACC4"
+				"7567E885B7166603"
+			]
+			description: ["{quests.tfg_tips.backpack_item_module_1.desc}"]
+			icon: "gregpacks:item_module_1"
+			id: "3F5E2493002E0DAC"
+			subtitle: "{quests.tfg_tips.backpack_item_module_1.subtitle}"
+			tasks: [
+				{
+					id: "4414479273025928"
+					item: "gregpacks:item_module_1"
+					type: "item"
+				}
+				{
+					id: "0947C9A3A0FF2C7A"
+					item: "gregpacks:fluid_module_1"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "146541F3678C242A"
+					item: "gregpacks:void_module_2"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2E77619B2BCD49C8"
+					item: "gregpacks:feeding_module"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2D22982B9D5BAE41"
+					item: "gregpacks:oversize_module"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.backpack_item_module_1.title}"
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0FFBB6177DEB0A23"
+				"7FA0ACB7F161F378"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{quests.tfg_tips.backpack_item_module_2.desc}"]
+			icon: "gregpacks:item_module_2"
+			id: "53833D685AD45872"
+			subtitle: "{quests.tfg_tips.backpack_item_module_2.subtitle}"
+			tasks: [
+				{
+					id: "436691E3BF479557"
+					item: "gregpacks:item_module_2"
+					type: "item"
+				}
+				{
+					id: "1DA9106C9FD2A686"
+					item: "gregpacks:fluid_module_2"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.backpack_item_module_2.title}"
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["13F2929C1C303A0B"]
+			dependency_requirement: "one_completed"
+			description: ["{quests.tfg_tips.backpack_item_module_3.desc}"]
+			icon: "gregpacks:item_module_3"
+			id: "109CC70214DF0066"
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "{quests.tfg_tips.backpack_item_module_3.subtitle}"
+			tasks: [
+				{
+					id: "7D70FFF3ED9E9F00"
+					item: "gregpacks:item_module_3"
+					type: "item"
+				}
+				{
+					id: "4D581B55C67497EB"
+					item: "gregpacks:fluid_module_3"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{quests.tfg_tips.backpack_item_module_3.title}"
+			x: 25.0d
+			y: 2.0d
 		}
 	]
 	subtitle: ["{quests.tfg_tips.tools_tips.subtitle}"]

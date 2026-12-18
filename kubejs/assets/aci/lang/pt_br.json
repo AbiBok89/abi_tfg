@@ -1,0 +1,15 @@
+{
+	"aci.util.missing": "Não implementado: %s",
+	"aci.util.tag": "Tag: %s",
+	"aci.enum.mob_category.ambient": "Ambiente",
+	"aci.enum.mob_category.axolotls": "Axolotes",
+	"aci.enum.mob_category.creature": "Criatura",
+	"aci.enum.mob_category.monster": "Monstro",
+	"aci.number.otherwise": "caso contrário %s",
+	"aci.number.range": "%s para %s",
+	"aci.number.var.level": "LVL",
+	"aci.number.var.score.desc": "pontuação \"%2$s\" (%1$s)",
+	"aci.spawn.category": "Categoria: %s",
+	"aci.spawn.dimension": "Dimensão: %s",
+	"aci.spawn.group_size": "Tamanho do Grupo: %s"
+}

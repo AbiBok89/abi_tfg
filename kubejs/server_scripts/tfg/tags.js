@@ -64,10 +64,11 @@ const registerTFGItemTags = (event) => {
 
 	event.add('tfc:sewing_needles', 'tfg:stainless_steel_needle')
 
-	// Airplane Upgrades
-	global.AIRCRAFT_UPGRADES.forEach(value => {
-		event.add('immersive_aircraft:upgrades', `tfg:${value}`);
-	})
+	event.add('tfg:bullet_casings', [
+		'tfg:small_bullet_casing',
+		'tfg:shell_bullet_casing',
+		'tfg:large_bullet_casing'
+	])
 
 	// Universal Circuits
 	global.UNIVERSAL_CIRCUIT_TIERS.forEach(tier => {
@@ -91,9 +92,17 @@ const registerTFGItemTags = (event) => {
 	event.add('forge:screws/any_bronze', '#forge:screws/bismuth_bronze')
 	event.add('forge:screws/any_bronze', '#forge:screws/black_bronze')
 
-	event.add('forge:rings/any_bronze', '#forge:rings/bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/bismuth_bronze')
-	event.add('forge:rings/any_bronze', '#forge:rings/black_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/bismuth_bronze')
+	event.add('tfg:any_bronze_rotor', '#forge:rotors/black_bronze')
+
+	event.add('tfg:any_bronze_ring', '#forge:rings/bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/bismuth_bronze')
+	event.add('tfg:any_bronze_ring', '#forge:rings/black_bronze')
+
+	event.add('tfg:any_bronze_foil', '#forge:foils/bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/bismuth_bronze')
+	event.add('tfg:any_bronze_foil', '#forge:foils/black_bronze')
 
 	// Steam Bloomery
     event.add("tfg:bloomery_basic_fuels", "minecraft:charcoal");
@@ -235,7 +244,7 @@ const registerTFGItemTags = (event) => {
 	// links and headstocks
 
 	const TRAIN_LINKS_AND_HEADSTOCKS = [
-	"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
+		"link_and_pin", "link_and_pin_linkless", "knuckle_coupler", "split_knuckle_coupler", "screwlink_coupler",
 	]
 
 	TRAIN_LINKS_AND_HEADSTOCKS.forEach(type => {
@@ -272,6 +281,9 @@ const registerTFGItemTags = (event) => {
 	event.add('tfc:usable_on_tool_rack', '#tfg:asphalt_road_stencils')
 	event.add('tfg:cloth_blocks', 'minecraft:white_wool')
 	event.add('minecraft:brick', 'tfg:stone_brick')
+
+	event.add('tfg:drinking_vessels', 'tfg:electric_flask')
+	event.add('tfc:usable_on_tool_rack', 'tfg:electric_flask')
 }
 
 //#region Blocks
