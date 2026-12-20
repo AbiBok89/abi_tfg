@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "2026-12-20-0-13-21-3",
+      "date": "2026-12-20",
+      "title": "Обновление TerraFirmaGreg-Modern",
+      "body": "Добавлен калькулятор для ковки.",
+      "packVersion": "0.13.21.3"
+    },
+    {
       "id": "2026-12-18-0-13-21-2",
       "date": "2026-12-18",
       "title": "Обновление TerraFirmaGreg-Modern",
