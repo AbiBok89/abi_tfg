@@ -10,22 +10,22 @@
 	quests: [
 		{
 			description: [
-				"This Chapter will be updated later on with &lSpace Progression&r. "
+				"{quests.abi_ru.literal.4283d696a437454b}"
 				""
-				"From this point onwards, the modpack is purely base GregTech. It's technically completable, but nothing is balanced, and we recommend playing something else until new chapters are released."
+				"{quests.abi_ru.literal.d6c10681322cf38c}"
 				""
-				"Thank you for playing!"
+				"{quests.abi_ru.literal.b8564290c0e0b5a8}"
 			]
 			icon: "createdeco:decal_warning"
 			id: "6C19392E36A88F33"
 			size: 2.5d
-			subtitle: "Here be dragons!"
+			subtitle: "{quests.abi_ru.literal.0ce7c01b7cd6413f}"
 			tasks: [{
 				id: "16F17ECCB810D2CB"
-				title: "Okay I understand it's not up to date"
+				title: "{quests.abi_ru.literal.9d2b8565d9ebeaaa}"
 				type: "checkmark"
 			}]
-			title: "Work in Progress"
+			title: "{quests.abi_ru.literal.3df88dc9db9ffbd0}"
 			x: 4.0d
 			y: 7.0d
 		}
@@ -64,6 +64,6 @@
 			y: 7.0d
 		}
 	]
-	subtitle: ["The quests are outdated. They will be update in a later update."]
-	title: "&1IV&r - Insane Voltage &6(WIP)&r"
+	subtitle: ["{quests.abi_ru.literal.1d0bb2e5abf2a93c}"]
+	title: "{quests.abi_ru.literal.bd55f72c69e23da3}"
 }

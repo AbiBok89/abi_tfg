@@ -1413,7 +1413,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:fired_molds)"
 					}
 				}
-				title: "Any #tfc:fired_molds"
+				title: "{quests.abi_ru.literal.e5fccf0e6034cb0e}"
 				type: "item"
 			}]
 			title: "{quests.combat_tips.mold_main.title}"
@@ -1446,7 +1446,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfc:bronze_anvils)"
 					}
 				}
-				title: "Any #tfc:bronze_anvils"
+				title: "{quests.abi_ru.literal.7c390af695fcd05d}"
 				type: "item"
 			}]
 			title: "{quests.combat_tips.bronze_main.title}"
@@ -1563,7 +1563,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/mv)"
 					}
 				}
-				title: "Any #gtceu:circuits/mv"
+				title: "{quests.abi_ru.literal.662d1cd7a8666039}"
 				type: "item"
 			}]
 			title: "{quests.transport.mv_main.title}"
@@ -1588,7 +1588,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/ev)"
 					}
 				}
-				title: "Any #gtceu:circuits/ev"
+				title: "{quests.abi_ru.literal.f53368b9f9bfa664}"
 				type: "item"
 			}]
 			title: "{quests.transport.ev_main.title}"
@@ -1613,7 +1613,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/hv)"
 					}
 				}
-				title: "Any #gtceu:circuits/hv"
+				title: "{quests.abi_ru.literal.9722c1d6d0f4ec10}"
 				type: "item"
 			}]
 			title: "{quests.combat_tips.hv_main.title}"
@@ -1637,7 +1637,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/iv)"
 					}
 				}
-				title: "Any #gtceu:circuits/iv"
+				title: "{quests.abi_ru.literal.0b79fbe6aa036420}"
 				type: "item"
 			}]
 			title: "{quests.combat_tips.iv_main.title}"
@@ -2700,7 +2700,7 @@
 						}
 					}
 					optional_task: true
-					title: "Any #wan_ancient_beasts:charger_armors"
+					title: "{quests.abi_ru.literal.e2f8642c059950b3}"
 					type: "item"
 				}
 			]
@@ -2875,7 +2875,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(gtceu:circuits/luv)"
 					}
 				}
-				title: "Any #gtceu:circuits/luv"
+				title: "{quests.abi_ru.literal.5af4951a5aba97cf}"
 				type: "item"
 			}]
 			title: "{quests.combat_tips.luv_main.title}"

@@ -770,7 +770,7 @@
 			subtitle: "{quests.tfg_tips.gt_power_tools.subtitle}"
 			tasks: [{
 				id: "5DA224C235E227E3"
-				title: "GT Tool"
+				title: "{quests.abi_ru.literal.120d8339fc4bcce0}"
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.gt_power_tools.title}"
@@ -786,7 +786,7 @@
 			subtitle: "{quests.tfg_tips.hazard_materials.subtitle}"
 			tasks: [{
 				id: "2BB4EAF68B305732"
-				title: "Hazard"
+				title: "{quests.abi_ru.literal.5c5f3b2772cfd475}"
 				type: "checkmark"
 			}]
 			title: "{quests.tfg_tips.hazard_materials.title}"
@@ -973,7 +973,7 @@
 				item: "gtceu:portable_scanner"
 				type: "item"
 			}]
-			title: "Tricorder"
+			title: "{quests.abi_ru.literal.08665d04573e6289}"
 			x: 2.0d
 			y: 11.0d
 		}

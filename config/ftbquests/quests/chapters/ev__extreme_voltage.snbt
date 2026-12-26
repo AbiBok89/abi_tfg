@@ -1885,7 +1885,7 @@
 		}
 		{
 			dependencies: ["7AC97F7850E31D95"]
-			description: ["Only used for perfectly looping hydrogen in the tungsten line now"]
+			description: ["{quests.abi_ru.literal.2d0d795154f7f687}"]
 			id: "73754BA22D90089E"
 			tasks: [{
 				id: "3CF029D7257DFE0C"

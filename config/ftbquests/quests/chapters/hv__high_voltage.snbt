@@ -1085,7 +1085,7 @@
 				item: "ad_astra:rocket_fin"
 				type: "item"
 			}]
-			title: "Rocket Fins"
+			title: "{quests.abi_ru.literal.ba38aca16b63263a}"
 			x: 6.5d
 			y: -2.0d
 		}

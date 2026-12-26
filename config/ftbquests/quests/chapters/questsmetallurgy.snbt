@@ -644,7 +644,7 @@
 						}
 					}
 					optional_task: true
-					title: "Any #forge:tools/spades"
+					title: "{quests.abi_ru.literal.1a57210814274f30}"
 					type: "item"
 				}
 			]
@@ -3081,7 +3081,7 @@
 						"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(tfchotornot:tongs)"
 					}
 				}
-				title: "Any #tfchotornot:tongs"
+				title: "{quests.abi_ru.literal.0a22dc715d9bb6d2}"
 				type: "item"
 			}]
 			title: "{quests.metal_age.tongs.title}"

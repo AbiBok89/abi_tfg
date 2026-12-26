@@ -290,7 +290,7 @@
 						"ftbfiltersystem:filter": "or(item(gtceu:mv_steam_turbine)item(gtceu:mv_gas_turbine)item(gtceu:mv_combustion)item(gtceu:mv_1a_energy_converter)item(gtceu:mv_4a_energy_converter)item(gtceu:mv_8a_energy_converter)item(gtceu:lv_transformer_1a)item(gtceu:lv_transformer_2a)item(gtceu:lv_transformer_4a))"
 					}
 				}
-				title: "MV Generators"
+				title: "{quests.abi_ru.literal.960afcca990ea2ed}"
 				type: "item"
 			}]
 			title: "{quests.medium_voltage.mv_energy.title}"
@@ -1296,7 +1296,7 @@
 						"ftbfiltersystem:filter": "or(item_tag(forge:quadruple_fluid_pipes)item_tag(forge:nonuple_fluid_pipes))"
 					}
 				}
-				title: "Multiple Channel Potin Pipes, please"
+				title: "{quests.abi_ru.literal.a74b2e19ae2a002e}"
 				type: "item"
 			}]
 			title: "{quests.medium_voltage.mv_mutli_channel.title}"

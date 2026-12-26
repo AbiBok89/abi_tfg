@@ -1743,7 +1743,7 @@
 							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:clothes_socks)"
 						}
 					}
-					title: "Any #curios:clothes_socks"
+					title: "{quests.abi_ru.literal.96bfdc3696ad0e92}"
 					type: "item"
 				}
 				{
@@ -1755,7 +1755,7 @@
 							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:clothes_pants)"
 						}
 					}
-					title: "Any #curios:clothes_pants"
+					title: "{quests.abi_ru.literal.b73a76f79ac225fe}"
 					type: "item"
 				}
 				{
@@ -1767,7 +1767,7 @@
 							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:clothes_torso)"
 						}
 					}
-					title: "Any #curios:clothes_torso"
+					title: "{quests.abi_ru.literal.fa02eabb7044c4f9}"
 					type: "item"
 				}
 				{
@@ -1779,7 +1779,7 @@
 							"ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:clothes_hat)"
 						}
 					}
-					title: "Any #curios:clothes_hat"
+					title: "{quests.abi_ru.literal.f65d1df89cbc0259}"
 					type: "item"
 				}
 			]

@@ -872,7 +872,7 @@
 				item: "gtceu:lv_machine_hull"
 				type: "item"
 			}]
-			title: "Low Voltage Tier"
+			title: "{quests.abi_ru.literal.47b913bbf8d69991}"
 			x: 0.0d
 			y: -7.0d
 		}
@@ -889,7 +889,7 @@
 				item: "gtceu:mv_machine_hull"
 				type: "item"
 			}]
-			title: "Medium Voltage Tier"
+			title: "{quests.abi_ru.literal.7cf84317010ff367}"
 			x: 0.0d
 			y: -5.0d
 		}
@@ -906,7 +906,7 @@
 				item: "gtceu:hv_machine_hull"
 				type: "item"
 			}]
-			title: "High Voltage Tier"
+			title: "{quests.abi_ru.literal.18aff8afb7c35eea}"
 			x: 0.0d
 			y: -3.0d
 		}
@@ -923,7 +923,7 @@
 				item: "gtceu:ev_machine_hull"
 				type: "item"
 			}]
-			title: "Extreme Voltage Tier"
+			title: "{quests.abi_ru.literal.a6cbcf53b7c53669}"
 			x: 0.0d
 			y: -1.0d
 		}
@@ -940,7 +940,7 @@
 				item: "gtceu:iv_machine_hull"
 				type: "item"
 			}]
-			title: "Insane Voltage Tier"
+			title: "{quests.abi_ru.literal.247e5bfdf04e2c92}"
 			x: 0.0d
 			y: 1.0d
 		}
@@ -957,13 +957,13 @@
 				item: "gtceu:luv_machine_hull"
 				type: "item"
 			}]
-			title: "Ludicrous Voltage Tier"
+			title: "{quests.abi_ru.literal.cdced04e48ff46c2}"
 			x: 0.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["1DB543EFEEB67238"]
-			description: ["TODO"]
+			description: ["{quests.abi_ru.literal.337e547a950fc8a9}"]
 			disable_toast: true
 			icon: "tfg:zpm_universal_circuit"
 			id: "39019EF278D09DF7"
@@ -975,13 +975,13 @@
 				item: "gtceu:zpm_machine_hull"
 				type: "item"
 			}]
-			title: "Zero Point Module Tier"
+			title: "{quests.abi_ru.literal.ad0aa70b124062e5}"
 			x: 0.0d
 			y: 5.0d
 		}
 		{
 			dependencies: ["39019EF278D09DF7"]
-			description: ["TODO"]
+			description: ["{quests.abi_ru.literal.337e547a950fc8a9}"]
 			disable_toast: true
 			icon: "tfg:uv_universal_circuit"
 			id: "7ECA77DFEE2F6F20"
@@ -993,7 +993,7 @@
 				item: "gtceu:uv_machine_hull"
 				type: "item"
 			}]
-			title: "Ultimate Voltage Tier"
+			title: "{quests.abi_ru.literal.b4fc86148a9a1c2e}"
 			x: 0.0d
 			y: 7.0d
 		}
